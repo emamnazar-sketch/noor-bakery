@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noor Bakery &amp; Cafe — Fresh Baked Every Morning | Sacramento</title>
+<meta name="description" content="Noor Bakery & Cafe — fresh breads, pastries, cakes, coffee and tea. Draft website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/logo.png">
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <p>Fresh from the oven every morning &nbsp;·&nbsp; Sacramento, California</p>
+</div>
+
+<!-- Header / nav -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Noor Bakery and Cafe — home">
+      <img src="assets/logo.png" alt="Noor Bakery &amp; Cafe logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#top">Home</a>
+      <a href="#story">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#visit">Visit Us</a>
+      <a class="btn btn-gold btn-nav" href="#visit">Order Ahead</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <img class="hero-logo" src="assets/logo.png" alt="Noor Bakery &amp; Cafe">
+      <h1>Baked at sunrise.<br>Gone by sunset.</h1>
+      <p class="hero-sub">Breads, pastries and cakes made fresh in small batches, with coffee and tea poured all day. When the tray is empty, that&rsquo;s it for the day &mdash; so come early.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#menu">See the Menu</a>
+        <a class="btn btn-outline" href="#visit">Plan Your Visit</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="assets/hero-bread.webp" alt="A rustic round loaf of fresh sourdough bread on a wooden board">
+    </figure>
+  </section>
+
+  <!-- Featured favorites -->
+  <section class="section favorites">
+    <div class="section-head">
+      <p class="eyebrow">From the counter</p>
+      <h2>Favorites</h2>
+      <p class="section-sub">The trays that empty first, most mornings.</p>
+    </div>
+    <div class="card-row">
+      <article class="food-card">
+        <img src="assets/croissants.webp" alt="Golden butter croissants stacked on a white plate">
+        <div class="food-card-body">
+          <div class="food-card-top"><h3>Butter Croissants</h3></div>
+          <p>Flaky, golden, and baked in small batches through the morning.</p>
+        </div>
+      </article>
+      <article class="food-card">
+        <img src="assets/baklava.webp" alt="Pistachio baklava on a small plate">
+        <div class="food-card-body">
+          <div class="food-card-top"><h3>Pistachio Baklava</h3></div>
+          <p>Thin layers of filo, crushed pistachio, and a light honey syrup.</p>
+        </div>
+      </article>
+      <article class="food-card">
+        <img src="assets/coffee.webp" alt="A cup of coffee with latte art on a saucer">
+        <div class="food-card-body">
+          <div class="food-card-top"><h3>Cafe Latte</h3></div>
+          <p>Smooth espresso with steamed milk, poured to order.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Our story -->
+  <section class="section story" id="story">
+    <div class="story-grid">
+      <figure class="story-photo">
+        <img src="assets/coffee.webp" alt="A warm cup of coffee with latte art">
+      </figure>
+      <div class="story-text">
+        <p class="eyebrow">Our story</p>
+        <h2>Noor means light</h2>
+        <p>Noor Bakery &amp; Cafe takes its name from the word for light &mdash; the first light of the morning, when the ovens are already warm and the first loaves are coming out.</p>
+        <p>Everything on the counter is made in small batches: breads with a proper crust, pastries that flake the way they should, and sweets that go with a slow cup of coffee or tea. No shortcuts, nothing sitting around from yesterday.</p>
+        <p class="story-note">This is a draft page &mdash; the bakery&rsquo;s own story, in their words, goes here once they share it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="section menu-section" id="menu">
+    <div class="section-head">
+      <p class="eyebrow">Eat &amp; drink</p>
+      <h2>Menu</h2>
+      <p class="section-sub">A sample menu for this draft. The final menu comes from the bakery.</p>
+    </div>
+
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab active" role="tab" aria-selected="true" data-target="menu-breads">Breads &amp; Pastries</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-target="menu-sweets">Cakes &amp; Sweets</button>
+      <button class="menu-tab" role="tab" aria-selected="false" data-target="menu-drinks">Coffee &amp; Tea</button>
+    </div>
+
+    <div class="menu-panel active" id="menu-breads" role="tabpanel">
+      <ul class="menu-list">
+        <li><div><h3>Butter Croissant</h3><p>Flaky and golden, baked through the morning</p></div></li>
+        <li><div><h3>Almond Croissant</h3><p>Filled with almond cream, topped with sliced almonds</p></div></li>
+        <li><div><h3>Cheese Fatayer</h3><p>Soft baked pastry with a warm cheese filling</p></div></li>
+        <li><div><h3>Spinach Fatayer</h3><p>Spinach, onion and a squeeze of lemon, folded and baked</p></div></li>
+        <li><div><h3>Za&rsquo;atar Manoushe</h3><p>Flatbread with olive oil and za&rsquo;atar, fresh from the oven</p></div></li>
+        <li><div><h3>Honeycomb Bread</h3><p>Soft rolls baked together, brushed with honey</p></div></li>
+        <li><div><h3>Sourdough Loaf</h3><p>Thick crust, soft middle &mdash; sold whole, while it lasts</p></div></li>
+      </ul>
+    </div>
+
+    <div class="menu-panel" id="menu-sweets" role="tabpanel">
+      <ul class="menu-list">
+        <li><div><h3>Pistachio Baklava</h3><p>Filo layers, crushed pistachio, light honey syrup</p></div></li>
+        <li><div><h3>Walnut Baklava</h3><p>The classic &mdash; walnut, cinnamon, crisp filo</p></div></li>
+        <li><div><h3>Basbousa</h3><p>Semolina cake soaked in syrup, topped with almond</p></div></li>
+        <li><div><h3>Pistachio Milk Cake</h3><p>Soft sponge soaked in sweet milk, pistachio on top</p></div></li>
+        <li><div><h3>Cheesecake Slice</h3><p>Baked fresh, plain and simple, with a biscuit base</p></div></li>
+        <li><div><h3>Date Ma&rsquo;amoul (4 pc)</h3><p>Shortbread cookies with a sweet date filling</p></div></li>
+      </ul>
+    </div>
+
+    <div class="menu-panel" id="menu-drinks" role="tabpanel">
+      <ul class="menu-list">
+        <li><div><h3>Espresso</h3><p>Short, strong, and straight to the point</p></div></li>
+        <li><div><h3>Cappuccino</h3><p>Espresso, steamed milk and a thick cap of foam</p></div></li>
+        <li><div><h3>Cafe Latte</h3><p>Smooth and milky, poured to order</p></div></li>
+        <li><div><h3>Cardamom Coffee</h3><p>Coffee brewed with ground cardamom, served small and hot</p></div></li>
+        <li><div><h3>Turkish Coffee</h3><p>Finely ground, simmered slow, served in a small cup</p></div></li>
+        <li><div><h3>Spiced Milk Tea</h3><p>Black tea simmered with milk and warm spices</p></div></li>
+        <li><div><h3>Fresh Mint Tea</h3><p>Black tea poured over fresh mint leaves</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section gallery" id="gallery">
+    <div class="section-head">
+      <p class="eyebrow">From the oven</p>
+      <h2>Gallery</h2>
+    </div>
+    <div class="gallery-grid">
+      <img src="assets/hero-bread.webp" alt="Fresh sourdough loaf on a wooden board">
+      <img src="assets/croissants.webp" alt="Butter croissants on a white plate">
+      <img src="assets/baklava.webp" alt="Pistachio baklava on a small plate">
+      <img src="assets/coffee.webp" alt="Coffee with latte art on a saucer">
+    </div>
+  </section>
+
+  <!-- Visit us -->
+  <section class="section visit" id="visit">
+    <div class="section-head">
+      <p class="eyebrow">Come by</p>
+      <h2>Visit Us</h2>
+    </div>
+    <article class="visit-card">
+      <img src="assets/croissants.webp" alt="Croissants at Noor Bakery and Cafe">
+      <div class="visit-body">
+        <h3>Noor Bakery &amp; Cafe</h3>
+        <p class="visit-status">Opening soon</p>
+        <dl class="visit-details">
+          <div><dt>Address</dt><dd>Address coming soon &mdash; Sacramento, CA</dd></div>
+          <div><dt>Hours</dt><dd>7:00 AM – 7:00 PM</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+14154164990">(415) 416-4990</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:order@noor-bakery.com">order@noor-bakery.com</a></dd></div>
+        </dl>
+        <div class="visit-actions">
+          <a class="btn btn-gold" href="#visit">Directions</a>
+          <a class="btn btn-dark" href="tel:+14154164990">Call</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <img class="footer-logo" src="assets/logo.png" alt="Noor Bakery &amp; Cafe">
+  <nav class="footer-nav">
+    <a href="#top">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#visit">Visit Us</a>
+  </nav>
+  <p class="footer-note">Draft website for Noor Bakery &amp; Cafe &mdash; menu and details are samples for design review and will be replaced with the bakery&rsquo;s real information.</p>
+  <p class="footer-copy">&copy; 2026 Noor Bakery &amp; Cafe · noor-bakery.com</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

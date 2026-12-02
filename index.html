@@ -4,10 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Noor Bakery &amp; Cafe — Fresh Baked Every Morning | Sacramento</title>
-<meta name="description" content="Noor Bakery & Cafe — fresh breads, pastries, cakes, coffee and tea in Sacramento, CA.">
+<meta name="description" content="Noor Bakery & Cafe in Sacramento — fresh breads, pastries, cakes, coffee and tea, baked every morning. Open daily 7:00 AM – 7:00 PM at 8887 Folsom Blvd.">
+<meta property="og:title" content="Noor Bakery &amp; Cafe — Fresh Baked Every Morning | Sacramento">
+<meta property="og:description" content="Fresh breads, pastries, cakes, coffee and tea, baked every morning in Sacramento. Open daily 7:00 AM – 7:00 PM.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://noor-bakery.com/">
+<meta property="og:image" content="https://noor-bakery.com/assets/hero-bread.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="assets/logo.png">
 </head>
@@ -44,12 +49,13 @@
   <section class="hero">
     <div class="hero-inner">
       <img class="hero-logo" src="assets/logo.png" alt="Noor Bakery &amp; Cafe">
-      <h1>Baked at sunrise.<br>Gone by sunset.</h1>
+      <h1>Baked at <em>sunrise</em>.<br>Gone by sunset.</h1>
       <p class="hero-sub">Breads, pastries and cakes made fresh in small batches, with coffee and tea poured all day. When the tray is empty, that&rsquo;s it for the day &mdash; so come early.</p>
       <div class="hero-actions">
         <a class="btn btn-gold" href="#menu">See the Menu</a>
         <a class="btn btn-outline" href="#visit">Plan Your Visit</a>
       </div>
+      <p class="hero-meta"><span>Open daily 7:00 AM – 7:00 PM</span><span class="hero-meta-dot" aria-hidden="true"></span><span>8887 Folsom Blvd, Sacramento</span></p>
     </div>
     <figure class="hero-photo">
       <img src="assets/hero-bread.webp" alt="A rustic round loaf of fresh sourdough bread on a wooden board">
@@ -65,21 +71,21 @@
     </div>
     <div class="card-row">
       <article class="food-card">
-        <img src="assets/croissants.webp" alt="Golden butter croissants stacked on a white plate">
+        <img src="assets/croissants.webp" alt="Golden butter croissants stacked on a white plate" loading="lazy" decoding="async">
         <div class="food-card-body">
           <div class="food-card-top"><h3>Butter Croissants</h3></div>
           <p>Flaky, golden, and baked in small batches through the morning.</p>
         </div>
       </article>
       <article class="food-card">
-        <img src="assets/baklava.webp" alt="Pistachio baklava on a small plate">
+        <img src="assets/baklava.webp" alt="Pistachio baklava on a small plate" loading="lazy" decoding="async">
         <div class="food-card-body">
           <div class="food-card-top"><h3>Pistachio Baklava</h3></div>
           <p>Thin layers of filo, crushed pistachio, and a light honey syrup.</p>
         </div>
       </article>
       <article class="food-card">
-        <img src="assets/coffee.webp" alt="A cup of coffee with latte art on a saucer">
+        <img src="assets/coffee.webp" alt="A cup of coffee with latte art on a saucer" loading="lazy" decoding="async">
         <div class="food-card-body">
           <div class="food-card-top"><h3>Cafe Latte</h3></div>
           <p>Smooth espresso with steamed milk, poured to order.</p>
@@ -89,26 +95,29 @@
   </section>
 
   <!-- Our story -->
+  <div class="band band-dark">
   <section class="section story" id="story">
     <div class="story-grid">
       <figure class="story-photo">
-        <img src="assets/coffee.webp" alt="A warm cup of coffee with latte art">
+        <img src="assets/story-baker.webp" alt="A baker holding a wooden tray of fresh sourdough loaves" loading="lazy" decoding="async">
       </figure>
       <div class="story-text">
         <p class="eyebrow">Our story</p>
-        <h2>Noor means light</h2>
+        <h2>Noor means <em>light</em></h2>
         <p>Noor Bakery &amp; Cafe takes its name from the word for light &mdash; the first light of the morning, when the ovens are already warm and the first loaves are coming out.</p>
         <p>Everything on the counter is made in small batches: breads with a proper crust, pastries that flake the way they should, and sweets that go with a slow cup of coffee or tea. No shortcuts, nothing sitting around from yesterday.</p>
       </div>
     </div>
   </section>
+  </div>
 
   <!-- Menu -->
+  <div class="band band-tint">
   <section class="section menu-section" id="menu">
     <div class="section-head">
       <p class="eyebrow">Eat &amp; drink</p>
       <h2>Menu</h2>
-      <p class="section-sub">Baked fresh every morning &mdash; when a tray sells out, it&rsquo;s gone for the day.</p>
+      <p class="section-sub">Baked fresh through the day, in small batches &mdash; when a tray sells out, it&rsquo;s gone until tomorrow.</p>
     </div>
 
     <div class="menu-tabs" role="tablist" aria-label="Menu categories">
@@ -152,18 +161,22 @@
       </ul>
     </div>
   </section>
+  </div>
 
   <!-- Gallery -->
   <section class="section gallery" id="gallery">
     <div class="section-head">
       <p class="eyebrow">From the oven</p>
       <h2>Gallery</h2>
+      <p class="section-sub">A look at the counter, most mornings.</p>
     </div>
     <div class="gallery-grid">
-      <img src="assets/hero-bread.webp" alt="Fresh sourdough loaf on a wooden board">
-      <img src="assets/croissants.webp" alt="Butter croissants on a white plate">
-      <img src="assets/baklava.webp" alt="Pistachio baklava on a small plate">
-      <img src="assets/coffee.webp" alt="Coffee with latte art on a saucer">
+      <figure class="gallery-item gallery-wide"><img src="assets/hero-bread.webp" alt="Fresh sourdough loaves on a wooden board" loading="lazy" decoding="async"></figure>
+      <figure class="gallery-item"><img src="assets/croissants.webp" alt="Butter croissants on a white plate" loading="lazy" decoding="async"></figure>
+      <figure class="gallery-item"><img src="assets/baklava.webp" alt="Pistachio baklava on a small plate" loading="lazy" decoding="async"></figure>
+      <figure class="gallery-item"><img src="assets/coffee.webp" alt="Coffee with latte art on a saucer" loading="lazy" decoding="async"></figure>
+      <figure class="gallery-item"><img src="assets/mint-tea.webp" alt="A glass of fresh mint tea" loading="lazy" decoding="async"></figure>
+      <figure class="gallery-item gallery-wide"><img src="assets/pastry-display.webp" alt="Trays of croissants, baklava and cakes on the bakery counter" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -174,7 +187,7 @@
       <h2>Visit Us</h2>
     </div>
     <article class="visit-card">
-      <img src="assets/croissants.webp" alt="Croissants at Noor Bakery and Cafe">
+      <img src="assets/croissants.webp" alt="Croissants at Noor Bakery and Cafe" loading="lazy" decoding="async">
       <div class="visit-body">
         <h3>Noor Bakery &amp; Cafe</h3>
         <p class="visit-status">Opening soon</p>
@@ -204,7 +217,8 @@
     <a href="#gallery">Gallery</a>
     <a href="#visit">Visit Us</a>
   </nav>
-  <p class="footer-note">Baked at sunrise. Gone by sunset.</p>
+  <p class="footer-note">Fresh breads, pastries, cakes, coffee and tea &mdash; baked every morning in Sacramento.</p>
+  <p class="footer-contact">8887 Folsom Blvd, Sacramento, CA 95826 &nbsp;·&nbsp; <a href="tel:+14154164990">(415) 416-4990</a> &nbsp;·&nbsp; <a href="mailto:order@noor-bakery.com">order@noor-bakery.com</a> &nbsp;·&nbsp; Open daily 7:00 AM – 7:00 PM</p>
   <p class="footer-copy">&copy; 2026 Noor Bakery &amp; Cafe · noor-bakery.com</p>
 </footer>
 

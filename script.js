@@ -1,4 +1,4 @@
-// Noor Bakery & Cafe — draft site interactions: menu tabs + mobile nav.
+// Noor Bakery & Cafe — site interactions: menu tabs + mobile nav.
 
 document.addEventListener('DOMContentLoaded', function () {
   // Menu tabs
